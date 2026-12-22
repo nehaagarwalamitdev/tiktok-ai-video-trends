@@ -1,0 +1,139 @@
+{
+  "title": "Viral TikTok & Reels AI Video Trends Catalog (2027)",
+  "studio": "ClipRemake",
+  "homepage": "https://clipremake.com",
+  "default_output": {
+    "format": "mp4",
+    "aspect_ratio": "9:16",
+    "synchronized_audio": true,
+    "watermark": false
+  },
+  "templates": [
+    {
+      "slug": "just-a-lil-bit-dance-ai",
+      "name": "Just a Lil Bit Dance AI",
+      "category": "dance_group",
+      "photos_required": "1-3",
+      "url": "https://clipremake.com/templates/just-a-lil-bit-dance-ai"
+    },
+    {
+      "slug": "tiny-desk-ai-video",
+      "name": "Tiny Desk AI Band",
+      "category": "music_band",
+      "photos_required": "1-4",
+      "url": "https://clipremake.com/templates/tiny-desk-ai-video"
+    },
+    {
+      "slug": "hotline-bling-ai",
+      "name": "Hotline Bling AI",
+      "category": "dance_solo_duo",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/hotline-bling-ai"
+    },
+    {
+      "slug": "pimp-walk-entrance-ai",
+      "name": "Pimp Walk Entrance AI",
+      "category": "walkout_entrance",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/pimp-walk-entrance-ai"
+    },
+    {
+      "slug": "red-carpet-dance-ai",
+      "name": "Red Carpet Dance AI",
+      "category": "dance_couple",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/red-carpet-dance-ai"
+    },
+    {
+      "slug": "la-bamba-subway-ai",
+      "name": "La Bamba Subway AI",
+      "category": "music_performance",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/la-bamba-subway-ai"
+    },
+    {
+      "slug": "bad-boys-reggie-ai",
+      "name": "Bad Boys Reggie AI (29s)",
+      "category": "movie_comedy_scene",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/bad-boys-reggie-ai"
+    },
+    {
+      "slug": "hotel-lobby-ai-trend",
+      "name": "Hotel Lobby AI Trend",
+      "category": "rap_duo",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/hotel-lobby-ai-trend"
+    },
+    {
+      "slug": "sob-x-rbe-freestyle-ai",
+      "name": "SOB X RBE Freestyle AI",
+      "category": "rap_group",
+      "photos_required": "1-3",
+      "url": "https://clipremake.com/templates/sob-x-rbe-freestyle-ai"
+    },
+    {
+      "slug": "i-love-the-smiths-ai",
+      "name": "I Love the Smiths AI",
+      "category": "dialogue_meme",
+      "photos_required": "2",
+      "url": "https://clipremake.com/templates/i-love-the-smiths-ai"
+    },
+    {
+      "slug": "wassup-in-a-minute-ai",
+      "name": "Wassup in a Minute AI",
+      "category": "trio_scene",
+      "photos_required": "1-3",
+      "url": "https://clipremake.com/templates/wassup-in-a-minute-ai"
+    },
+    {
+      "slug": "sheru-bhai-ai",
+      "name": "Sheru Bhai AI",
+      "category": "dialogue_scene",
+      "photos_required": "1-2",
+      "url": "https://clipremake.com/templates/sheru-bhai-ai"
+    },
+    {
+      "slug": "bad-boys-reggie-pets-ai",
+      "name": "Bad Boys Reggie Pets AI (18s)",
+      "category": "pets",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/bad-boys-reggie-pets-ai"
+    },
+    {
+      "slug": "singing-birthday-cat-ai",
+      "name": "Singing Birthday Cat AI",
+      "category": "pets",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/singing-birthday-cat-ai"
+    },
+    {
+      "slug": "gta-6-jet-ski-dog-ai",
+      "name": "GTA 6 Jet Ski Dog AI",
+      "category": "pets",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/gta-6-jet-ski-dog-ai"
+    },
+    {
+      "slug": "phonk-car-edit-ai",
+      "name": "Phonk Car Edit AI",
+      "category": "vehicle",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/phonk-car-edit-ai"
+    },
+    {
+      "slug": "need-for-speed-ai",
+      "name": "Need for Speed AI",
+      "category": "vehicle",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/need-for-speed-ai"
+    },
+    {
+      "slug": "ai-santa-caught-on-camera",
+      "name": "AI Santa Caught on Camera",
+      "category": "home_camera_scene",
+      "photos_required": "1",
+      "url": "https://clipremake.com/templates/ai-santa-caught-on-camera"
+    }
+  ]
+}
